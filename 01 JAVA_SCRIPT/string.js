@@ -1,3 +1,6 @@
+var name = "Sneha";
+name.length;
+
 // genertaing a random number 
 var noOfBottle = 99;
 var  randomNumber1 = Math.floor( Math.random() *6 ) + 1 ;
@@ -34,3 +37,9 @@ y = x++;    // y = 3 because its post increement so first assign then increment
 // x = x + 1; x=4
 // so final values are x=4 and y=3
 y += 1; // y = 4
+
+
+// Dog age to human Age 
+var dogAge = prompt("Enter your dog age");
+var humanAge = (dogAge - 2) * 4 + 21;
+alert("Your dog age in human age is " + humanAge);  
